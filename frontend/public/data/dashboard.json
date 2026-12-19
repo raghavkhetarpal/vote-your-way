@@ -1,0 +1,2386 @@
+{
+  "project_metadata": {
+    "project_name": "Vote Your Way",
+    "subtitle": "Explore political commitments, policy priorities, and pledge specificity across Indian election manifestos.",
+    "dataset_version": "v1",
+    "dataset_sha256": "5b7a115031e8f76809aa6317ed11f3e09655153de4f1dde4186e79106efc80f3",
+    "generated_at_utc": "2026-12-19T12:53:05.164231+00:00",
+    "scope_note": "Vote Your Way helps readers explore what political parties propose in their election manifestos\u2014identifying policy commitments, measuring how specific they are, and comparing priorities across parties and election cycles."
+  },
+  "dataset_overview": {
+    "total_annotated_statements": 800,
+    "total_manifesto_documents": 8,
+    "parties": [
+      "BJP",
+      "INC"
+    ],
+    "election_years": [
+      2009,
+      2014,
+      2019,
+      2024
+    ],
+    "total_extracted_corpus_promises": 3153,
+    "unresolved_total": 35,
+    "provenance_breakdown": [
+      {
+        "provenance": "ADJUDICATED_129_RESOLVED",
+        "count": 97,
+        "pct": 12.12
+      },
+      {
+        "provenance": "ADJUDICATED_129_UNRESOLVED",
+        "count": 32,
+        "pct": 4.0
+      },
+      {
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120",
+        "count": 110,
+        "pct": 13.75
+      },
+      {
+        "provenance": "SINGLE_ANNOTATOR_NOT_REVIEWED",
+        "count": 523,
+        "pct": 65.38
+      },
+      {
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED",
+        "count": 35,
+        "pct": 4.38
+      },
+      {
+        "provenance": "TARGETED_38_PERSON_X_UNRESOLVED",
+        "count": 3,
+        "pct": 0.38
+      }
+    ],
+    "task_eligibility": {
+      "stage1_pledge_id": {
+        "eligible_n": 775,
+        "excluded_uncertain_n": 25
+      },
+      "stage2_specificity": {
+        "eligible_n": 462,
+        "excluded_non_pledge_or_s1_uncertain_n": 337,
+        "excluded_s2_uncertain_n": 1
+      },
+      "stage3_policy_area": {
+        "eligible_n": 453,
+        "excluded_non_pledge_or_s1_uncertain_n": 337,
+        "excluded_s3_uncertain_n": 10
+      }
+    }
+  },
+  "manifesto_coverage": [
+    {
+      "document_id": "BJP_2009",
+      "party": "BJP",
+      "year": 2009,
+      "annotated_sample_n": 100,
+      "pledge_count": 66,
+      "non_pledge_count": 33,
+      "uncertain_count": 1,
+      "stage2_eligible_n": 66,
+      "stage3_eligible_n": 64,
+      "extracted_corpus_promises": 378
+    },
+    {
+      "document_id": "BJP_2014",
+      "party": "BJP",
+      "year": 2014,
+      "annotated_sample_n": 100,
+      "pledge_count": 71,
+      "non_pledge_count": 25,
+      "uncertain_count": 4,
+      "stage2_eligible_n": 71,
+      "stage3_eligible_n": 66,
+      "extracted_corpus_promises": 245
+    },
+    {
+      "document_id": "BJP_2019",
+      "party": "BJP",
+      "year": 2019,
+      "annotated_sample_n": 100,
+      "pledge_count": 57,
+      "non_pledge_count": 43,
+      "uncertain_count": 0,
+      "stage2_eligible_n": 57,
+      "stage3_eligible_n": 57,
+      "extracted_corpus_promises": 430
+    },
+    {
+      "document_id": "BJP_2024",
+      "party": "BJP",
+      "year": 2024,
+      "annotated_sample_n": 100,
+      "pledge_count": 61,
+      "non_pledge_count": 39,
+      "uncertain_count": 0,
+      "stage2_eligible_n": 61,
+      "stage3_eligible_n": 61,
+      "extracted_corpus_promises": 424
+    },
+    {
+      "document_id": "INC_2009",
+      "party": "INC",
+      "year": 2009,
+      "annotated_sample_n": 100,
+      "pledge_count": 36,
+      "non_pledge_count": 64,
+      "uncertain_count": 0,
+      "stage2_eligible_n": 36,
+      "stage3_eligible_n": 36,
+      "extracted_corpus_promises": 144
+    },
+    {
+      "document_id": "INC_2014",
+      "party": "INC",
+      "year": 2014,
+      "annotated_sample_n": 100,
+      "pledge_count": 46,
+      "non_pledge_count": 41,
+      "uncertain_count": 13,
+      "stage2_eligible_n": 45,
+      "stage3_eligible_n": 44,
+      "extracted_corpus_promises": 443
+    },
+    {
+      "document_id": "INC_2019",
+      "party": "INC",
+      "year": 2019,
+      "annotated_sample_n": 100,
+      "pledge_count": 60,
+      "non_pledge_count": 34,
+      "uncertain_count": 6,
+      "stage2_eligible_n": 60,
+      "stage3_eligible_n": 59,
+      "extracted_corpus_promises": 619
+    },
+    {
+      "document_id": "INC_2024",
+      "party": "INC",
+      "year": 2024,
+      "annotated_sample_n": 100,
+      "pledge_count": 66,
+      "non_pledge_count": 33,
+      "uncertain_count": 1,
+      "stage2_eligible_n": 66,
+      "stage3_eligible_n": 66,
+      "extracted_corpus_promises": 470
+    }
+  ],
+  "pledge_statistics": {
+    "stage1_distribution": [
+      {
+        "label": "PLEDGE",
+        "count": 463,
+        "pct": 57.88
+      },
+      {
+        "label": "NON_PLEDGE",
+        "count": 312,
+        "pct": 39.0
+      },
+      {
+        "label": "UNCERTAIN",
+        "count": 25,
+        "pct": 3.12
+      }
+    ],
+    "precomputed_examples": [
+      {
+        "sample_id": "BJP_2009_s235",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 15,
+        "text": "It has been the consistent policy of the BJP to promote the interests of people of Indian origin living abroad.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2009_s250",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 15,
+        "text": "All personnel of the Army, Air Force and Navy, as also paramilitary forces, will be exempt from paying income tax on their salaries and perquisites; c.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L7",
+        "policy_area": "Economy and taxation",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2009_s315",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 19,
+        "text": "Exempt income up to Rs 3 lakh from Income Tax.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L7",
+        "policy_area": "Economy and taxation",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2009_s317",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 19,
+        "text": "Income of all senior citizens by way of pension will be exempt from Income Tax.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L7",
+        "policy_area": "Economy and taxation",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2009_s345",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 21,
+        "text": "Fifteen new cities, with world class infrastructure facilities and amenities, will be built in five years.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L5",
+        "policy_area": "Infrastructure and transport",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2009_s367",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 22,
+        "text": "Heavily invest funds in agriculture to reverse the trend set by the Congress-led UPA and make the farm sector an equal engine of growth along with industry and the services sector.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Agriculture and rural development",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2009_s376",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 23,
+        "text": "The BJP will adopt a National Land Use Policy which will protect the interests of farmers.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Agriculture and rural development",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2009_s380",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 23,
+        "text": "Farmers will be compensated at market rates for any land acquired for infrastructure purposes.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Agriculture and rural development",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2009_s390",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 24,
+        "text": "After agriculture, the retail sector is the largest employer of nearly four crore people.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2009_s418",
+        "document_id": "BJP_2009",
+        "party": "BJP",
+        "year": 2009,
+        "page": 26,
+        "text": "It is the Government\u2019s duty to help them achieve these aspirations and ambitions, and make them capable of taking on all challenges and converting them into opportunities.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2014_s2",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 2,
+        "text": "| will spare no effort to fulfill the party\u2019s promises, will not do anything for my personal gain or act out of ill- will.\u201d - Shri Narendra Modi \\ iW BJP @",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2014_s69",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 6,
+        "text": "- Strive for scale and speed with futuristic vision.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L3",
+        "policy_area": "Governance and administration",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2014_s79",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 6,
+        "text": "The BJP will work for restoring the trust and credibility of the Government.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L3",
+        "policy_area": "Governance and administration",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2014_s129",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 8,
+        "text": "Hence, we propose to implement them through an appropriate body under the PMO.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Governance and administration",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2014_s132",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 8,
+        "text": "Corruption at any - Use technology to reduce the burden of books on children.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Education",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2014_s175",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 9,
+        "text": "- Set up a National Judicial Commission for the appointment of judges in higher judiciary.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Governance and administration",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2014_s179",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 9,
+        "text": "- Modernize the police force.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Defence and national security",
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2014_s194",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 10,
+        "text": "It is the duty of the government to enable every Indian to realize his or her - Address the issue of under-nutrition and malnutrition.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L3",
+        "policy_area": "Healthcare",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2014_s223",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 11,
+        "text": "access to minor forest produce and creating a network of rural haats (markets).",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Agriculture and rural development",
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2014_s237",
+        "document_id": "BJP_2014",
+        "party": "BJP",
+        "year": 2014,
+        "page": 11,
+        "text": "BJP is committed to ensure that all communities are equal partners in India's progress.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L3",
+        "policy_area": "Social welfare and inclusion",
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2019_s49",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 4,
+        "text": "Having seen the work of different political parties and ideologies, the people of India are convinced that if there is one party that can address their problems, it is the BJP.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2019_s60",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 5,
+        "text": "None of the vision documents or manifestos of the Bharatiya Janata Party are either temporary or a mere pile of papers.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2019_s88",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 6,
+        "text": "In the field of space too, India has emerged as a global power.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2019_s113",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 7,
+        "text": "India has moved on the path of progress at an unprecedented pace after Prime Minister Shri Narendra Modi-led NDA government won a decisive mandate to form the government and serve the people of India.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2019_s135",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 8,
+        "text": "By accomplishing all these tasks, we have presented the example of an accountable, sensitive and strong-willed government.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2019_s173",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 10,
+        "text": "Agriculture employs a large proportion of our labour force.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2019_s197",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 10,
+        "text": "This propagated a corrupt, self-servicing system of political patronage that came to pervade every aspect of life in India.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2019_s198",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 10,
+        "text": "In 2014, the country voted decisively to end this system.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2019_s238",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 12,
+        "text": "We are committed to overcome all obstacles that come in the way of development and provide adequate financial resources to all the regions of the state.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Governance and administration",
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2019_s272",
+        "document_id": "BJP_2019",
+        "party": "BJP",
+        "year": 2019,
+        "page": 14,
+        "text": "Cooperatives We recognize the role of cooperatives and Farmer Producer Organizations (FPOs) can play in ensuring better market linkages and opportunities in the agricultural sector and we are committed to support and strengthen them.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L3",
+        "policy_area": "Agriculture and rural development",
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2024_s29",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 5,
+        "text": "The proactive nature of our approach is such that we have already worked on a plan of the decisions to be taken in the first 100 days of the new government.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2024_s31",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 5,
+        "text": "In the next five years, we will take our nation into the top 3 economies of the world, launch a final and decisive assault against poverty, open up newer avenues of growth in various sectors, further intensify our battle against corruption, unveil the next generation of reforms, and take a number of pro-people decisions and actions.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L5",
+        "policy_area": "Economy and taxation",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2024_s44",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 6,
+        "text": "In just ten years, our government has achieved path-breaking milestones.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2024_s56",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 6,
+        "text": "We are building an equitable society because we have a leader who cares.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2024_s90",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 14,
+        "text": "MODI KI GUARANTEE FOR GARIB PARIVAR JAN We are committed to supporting every garib parivar in coming out of poverty and leading a dignified life.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L3",
+        "policy_area": "Social welfare and inclusion",
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2024_s94",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 14,
+        "text": "We will continue to provide free ration for the next five years under PM Garib Kalyan Anna Yojana.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L4",
+        "policy_area": "Social welfare and inclusion",
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2024_s106",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 15,
+        "text": "Clean Cooking Fuel Under PM Ujjwala Yojana more than 10 crore beneficiaries have been provided LPG connections.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "BJP_2024_s114",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 16,
+        "text": "This includes support for affordable quality housing and healthcare, access to quality education and ample employment opportunities.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2024_s149",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 20,
+        "text": "We guarantee high-quality education, world-class sports facilities, employment and entrepreneurial opportunities to all young citizens through the NEP and other programmes.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Education",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "BJP_2024_s180",
+        "document_id": "BJP_2024",
+        "party": "BJP",
+        "year": 2024,
+        "page": 23,
+        "text": "We will expand these programmes with focus on dignified elderly living.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L3",
+        "policy_area": "Social welfare and inclusion",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s8",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 3,
+        "text": "The Indian National Congress seeks this mandate on the strength of the performance of the Congress-led UPA government during 2004-09.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s69",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 4,
+        "text": "The Indian National Congress\u2019s secular and liberal nationalism is founded on a celebration of India\u2019s many diversities.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s77",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 5,
+        "text": "It was this campaign that led to Pakistan admitting, for the first time, that Pakistani citizens were responsible for the attacks.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s121",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 6,
+        "text": "India has today a place of honour in every global forum.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s129",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 6,
+        "text": "New battalions have been raised and new hubs for anti-terrorist forces created across the country.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s131",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 6,
+        "text": "Significant success has been recorded in the fight against insurgency in some northeastern States and J&K.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s132",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 6,
+        "text": "The record turnout in the recent assembly polls in J&K by people braving calls of boycott and threats of violence is a tribute to their desire for peace and a vindication of the approach adopted by the Indian National Congress and the Prime Minister personally.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s133",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 6,
+        "text": "The security forces have also successfully foiled the plans of Naxalites to expand their nefarious activities.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s134",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 6,
+        "text": "We have raised our level of preparedness to meet any terrorist threat or attack.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2009_s146",
+        "document_id": "INC_2009",
+        "party": "INC",
+        "year": 2009,
+        "page": 7,
+        "text": "The Way Forward The Indian National Congress says what it means and means what it says.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2014_s8",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 2,
+        "text": "We believe this unique exercise has made the Manifesto inclusive and fully reflective of the voice of the people of India.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2014_s50",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 3,
+        "text": "In the 1980\u2019s, economic reforms were launched in response to new challenges, to Our vision is one of inclusive and sustainable growth fuelled by agricultural development, 3",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2014_s69",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 4,
+        "text": "Societies cannot be built on injustice and hatred.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2014_s71",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 5,
+        "text": "I t was the tireless campaign and vision of Sonia Gandhi, President of the The 2009 Mandate was to safeguard and advance the interests of India\u2019s farmers and create an environment conducive to their prosperity.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2014_s103",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 5,
+        "text": "Telephone density in rural areas has increased 26 times.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2014_s151",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 7,
+        "text": "The Indira Awaas Yojana and the Rajiv Awaas Yojana will be expanded to cover all poor rural and urban households.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L5",
+        "policy_area": "Social welfare and inclusion",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2014_s174",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 7,
+        "text": "We will promote an open and dollars over the next decade on upgrading India\u2019s power, transport and other development infrastructure.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Infrastructure and transport",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2014_s184",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 7,
+        "text": "Together, these rights will provide an economic platform for people below the middle class to transform their lives and to transform India primarily through their own effort, not through any handouts of the government.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2014_s240",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 9,
+        "text": "Reserve Bank of India must strike a balance The Indian National Congress is committed to achieving 8 % growth per year, within 3 years, to be sustained over the next two decades.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L5",
+        "policy_area": "Economy and taxation",
+        "provenance": "TARGETED_38_PERSON_X_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2014_s248",
+        "document_id": "INC_2014",
+        "party": "INC",
+        "year": 2014,
+        "page": 9,
+        "text": "The Public Private Partnership (PPP) model must be made more transparent and competitive and more widely used.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Economy and taxation",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2019_s9",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 5,
+        "text": "Our Manifesto Committee organised 121 consultations with the public and 53 consultations with experts such as farmers, entrepreneurs, economists, students, teachers, women\u2019s groups, doctors, lawyers and many others.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2019_s46",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 6,
+        "text": "The 2019 general elections will be held during Mahatma Gandhi\u2019s 150th birth anniversary year.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2019_s126",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 11,
+        "text": "All of the 4 lakh vacancies as on 1 April 2019 in the Central Government, Central Public Sector Enterprises, Judiciary and Parliament will be filled before the end of March 2020.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L5",
+        "policy_area": "Employment and livelihoods",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2019_s131",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 11,
+        "text": "This means freedom from \u2018Inspector Raj\u2019 until they stabilise.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2019_s160",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 12,
+        "text": "Congress will acquire patents, create a patent pool and make advanced technologies available to small and medium businesses.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Economy and taxation",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2019_s183",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 13,
+        "text": "We will formulate a policy on Clean Energy in existing power plants that use fossil fuels and promote Green Energy to enhance the share of solar and wind energy in the total supply of energy.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Environment and energy",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2019_s254",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 16,
+        "text": "We will revive, strengthen and improve the old system of \u2018Agricultural Extension Services\u2019 and bring the best knowledge and best practices to every agricultural holding in the country.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Agriculture and rural development",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2019_s265",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 17,
+        "text": "Increasing the guaranteed days of employment up to 150 days in cases where 100 days have been achieved in a block/district; 19.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L7",
+        "policy_area": "Employment and livelihoods",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2019_s272",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 17,
+        "text": "Wealth creation and the welfare of our people are our 2 principal goals.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L3",
+        "policy_area": "Other",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2019_s324",
+        "document_id": "INC_2019",
+        "party": "INC",
+        "year": 2019,
+        "page": 18,
+        "text": "Every sector of the economy needs credit.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2024_s28",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 5,
+        "text": "Every institution, including Constitutional bodies, has been undermined and, in some cases, forced to become subservient to the government.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2024_s44",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 6,
+        "text": "The gravest danger is that India may no longer be a truly free and democratic republic.",
+        "pledge_label": "NON_PLEDGE",
+        "specificity_level": null,
+        "policy_area": null,
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2024_s62",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 7,
+        "text": "We will enhance institutional credit to SC and ST for home-building, starting businesses and purchasing assets.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Economy and taxation",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2024_s84",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 8,
+        "text": "Every manual scavenger will be rehabilitated, re-skilled, provided a job and assured a life of dignity and safety.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L5",
+        "policy_area": "Social welfare and inclusion",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2024_s130",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 11,
+        "text": "A second ASHA will be appointed in villages with a population of over 2,500.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L7",
+        "policy_area": "Healthcare",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2024_s135",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 11,
+        "text": "All manufacturers of medicines will be under strict scrutiny for maintaining quality and following good manufacturing practices.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Healthcare",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      },
+      {
+        "sample_id": "INC_2024_s146",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 11,
+        "text": "We will expand the mid-day meal scheme up to Class XII.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Education",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2024_s155",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 12,
+        "text": "Apprentices will get 1 lakh a year.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L7",
+        "policy_area": "Employment and livelihoods",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2024_s163",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 12,
+        "text": "Congress will restructure the Fund of Funds Scheme for start-ups and allocate 50 per cent of the available fund, as far as possible equally among all districts, for providing funds to youth below 40 years of age to start their own businesses and generate employment.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L7",
+        "policy_area": "Economy and taxation",
+        "provenance": "ADJUDICATED_129_RESOLVED"
+      },
+      {
+        "sample_id": "INC_2024_s196",
+        "document_id": "INC_2024",
+        "party": "INC",
+        "year": 2024,
+        "page": 14,
+        "text": "We will provide free and unlimited Internet on college and school campuses to increase accessibility and connectivity.",
+        "pledge_label": "PLEDGE",
+        "specificity_level": "L6",
+        "policy_area": "Education",
+        "provenance": "SINGLE_ANNOTATOR_IN_RANDOM120"
+      }
+    ]
+  },
+  "specificity_distribution": [
+    {
+      "level": "L2",
+      "name": "Rhetorical pledge",
+      "count": 2,
+      "pct_of_pledges": 0.43
+    },
+    {
+      "level": "L3",
+      "name": "General pledge",
+      "count": 112,
+      "pct_of_pledges": 24.19
+    },
+    {
+      "level": "L4",
+      "name": "Continuity pledge",
+      "count": 5,
+      "pct_of_pledges": 1.08
+    },
+    {
+      "level": "L5",
+      "name": "Goal pledge",
+      "count": 39,
+      "pct_of_pledges": 8.42
+    },
+    {
+      "level": "L6",
+      "name": "Action pledge",
+      "count": 276,
+      "pct_of_pledges": 59.61
+    },
+    {
+      "level": "L7",
+      "name": "Detailed pledge",
+      "count": 28,
+      "pct_of_pledges": 6.05
+    },
+    {
+      "level": "UNCERTAIN",
+      "name": "Uncertain",
+      "count": 1,
+      "pct_of_pledges": 0.22
+    }
+  ],
+  "policy_area_distribution": [
+    {
+      "policy_area": "Governance and administration",
+      "count": 81,
+      "pct_of_pledges": 17.49
+    },
+    {
+      "policy_area": "Economy and taxation",
+      "count": 60,
+      "pct_of_pledges": 12.96
+    },
+    {
+      "policy_area": "Agriculture and rural development",
+      "count": 52,
+      "pct_of_pledges": 11.23
+    },
+    {
+      "policy_area": "Social welfare and inclusion",
+      "count": 52,
+      "pct_of_pledges": 11.23
+    },
+    {
+      "policy_area": "Environment and energy",
+      "count": 39,
+      "pct_of_pledges": 8.42
+    },
+    {
+      "policy_area": "Education",
+      "count": 38,
+      "pct_of_pledges": 8.21
+    },
+    {
+      "policy_area": "Employment and livelihoods",
+      "count": 31,
+      "pct_of_pledges": 6.7
+    },
+    {
+      "policy_area": "Defence and national security",
+      "count": 23,
+      "pct_of_pledges": 4.97
+    },
+    {
+      "policy_area": "Healthcare",
+      "count": 23,
+      "pct_of_pledges": 4.97
+    },
+    {
+      "policy_area": "Infrastructure and transport",
+      "count": 20,
+      "pct_of_pledges": 4.32
+    },
+    {
+      "policy_area": "Other",
+      "count": 19,
+      "pct_of_pledges": 4.1
+    },
+    {
+      "policy_area": "Foreign affairs and trade",
+      "count": 15,
+      "pct_of_pledges": 3.24
+    },
+    {
+      "policy_area": "UNCERTAIN",
+      "count": 10,
+      "pct_of_pledges": 2.16
+    }
+  ],
+  "model_comparison": {
+    "evaluation_protocol": "8-fold Leave-One-Document-Out (LODO) cross-validation over 8 manifesto documents; document-cluster bootstrap (B=10,000) for 95% CIs.",
+    "selected_research_architecture": {
+      "stage1": "Method 2: Fine-tuned bert-base-uncased",
+      "stage2": "Method 2: Fine-tuned bert-base-uncased",
+      "stage3": "Method 1: word + char_wb TF-IDF + balanced Logistic Regression",
+      "retrieval": "Lexical TF-IDF / Okapi BM25 (separate component)",
+      "within_stage_hybrid_justified": false
+    },
+    "stages": {
+      "stage1_pledge_id": {
+        "eligible_n": 775,
+        "tfidf": {
+          "accuracy": 0.889,
+          "macro_f1": 0.885,
+          "weighted_f1": 0.8892,
+          "per_class": {
+            "NON_PLEDGE": {
+              "precision": 0.8553,
+              "recall": 0.8718,
+              "f1": 0.8635,
+              "support": 312
+            },
+            "PLEDGE": {
+              "precision": 0.9125,
+              "recall": 0.9006,
+              "f1": 0.9065,
+              "support": 463
+            }
+          },
+          "folds": [
+            {
+              "held_out_document": "BJP_2009",
+              "train_n": 676,
+              "test_n": 99,
+              "accuracy": 0.9091,
+              "macro_f1": 0.8985
+            },
+            {
+              "held_out_document": "BJP_2014",
+              "train_n": 679,
+              "test_n": 96,
+              "accuracy": 0.8229,
+              "macro_f1": 0.7879
+            },
+            {
+              "held_out_document": "BJP_2019",
+              "train_n": 675,
+              "test_n": 100,
+              "accuracy": 0.92,
+              "macro_f1": 0.9188
+            },
+            {
+              "held_out_document": "BJP_2024",
+              "train_n": 675,
+              "test_n": 100,
+              "accuracy": 0.94,
+              "macro_f1": 0.9363
+            },
+            {
+              "held_out_document": "INC_2009",
+              "train_n": 675,
+              "test_n": 100,
+              "accuracy": 0.94,
+              "macro_f1": 0.9322
+            },
+            {
+              "held_out_document": "INC_2014",
+              "train_n": 688,
+              "test_n": 87,
+              "accuracy": 0.7471,
+              "macro_f1": 0.7444
+            },
+            {
+              "held_out_document": "INC_2019",
+              "train_n": 681,
+              "test_n": 94,
+              "accuracy": 0.8404,
+              "macro_f1": 0.8236
+            },
+            {
+              "held_out_document": "INC_2024",
+              "train_n": 676,
+              "test_n": 99,
+              "accuracy": 0.9697,
+              "macro_f1": 0.9656
+            }
+          ]
+        },
+        "bert": {
+          "accuracy": 0.9316,
+          "macro_f1": 0.9286,
+          "weighted_f1": 0.9315,
+          "per_class": {
+            "NON_PLEDGE": {
+              "precision": 0.9246,
+              "recall": 0.9038,
+              "f1": 0.9141,
+              "support": 312
+            },
+            "PLEDGE": {
+              "precision": 0.9362,
+              "recall": 0.9503,
+              "f1": 0.9432,
+              "support": 463
+            }
+          },
+          "folds": [
+            {
+              "held_out_document": "BJP_2009",
+              "val_document": "BJP_2014",
+              "train_n": 580,
+              "val_n": 96,
+              "test_n": 99,
+              "best_val_macro_f1": 0.8918,
+              "accuracy": 0.9798,
+              "macro_f1": 0.9769
+            },
+            {
+              "held_out_document": "BJP_2014",
+              "val_document": "BJP_2019",
+              "train_n": 579,
+              "val_n": 100,
+              "test_n": 96,
+              "best_val_macro_f1": 0.9488,
+              "accuracy": 0.8854,
+              "macro_f1": 0.8567
+            },
+            {
+              "held_out_document": "BJP_2019",
+              "val_document": "BJP_2024",
+              "train_n": 575,
+              "val_n": 100,
+              "test_n": 100,
+              "best_val_macro_f1": 0.9576,
+              "accuracy": 0.93,
+              "macro_f1": 0.9288
+            },
+            {
+              "held_out_document": "BJP_2024",
+              "val_document": "INC_2009",
+              "train_n": 575,
+              "val_n": 100,
+              "test_n": 100,
+              "best_val_macro_f1": 0.9236,
+              "accuracy": 0.95,
+              "macro_f1": 0.9461
+            },
+            {
+              "held_out_document": "INC_2009",
+              "val_document": "INC_2014",
+              "train_n": 588,
+              "val_n": 87,
+              "test_n": 100,
+              "best_val_macro_f1": 0.8843,
+              "accuracy": 0.94,
+              "macro_f1": 0.9349
+            },
+            {
+              "held_out_document": "INC_2014",
+              "val_document": "INC_2019",
+              "train_n": 594,
+              "val_n": 94,
+              "test_n": 87,
+              "best_val_macro_f1": 0.9309,
+              "accuracy": 0.8506,
+              "macro_f1": 0.8466
+            },
+            {
+              "held_out_document": "INC_2019",
+              "val_document": "INC_2024",
+              "train_n": 582,
+              "val_n": 99,
+              "test_n": 94,
+              "best_val_macro_f1": 0.9887,
+              "accuracy": 0.9043,
+              "macro_f1": 0.8992
+            },
+            {
+              "held_out_document": "INC_2024",
+              "val_document": "BJP_2009",
+              "train_n": 577,
+              "val_n": 99,
+              "test_n": 99,
+              "best_val_macro_f1": 0.9769,
+              "accuracy": 1.0,
+              "macro_f1": 1.0
+            }
+          ]
+        },
+        "majority_macro_f1": 0.374,
+        "complementarity": {
+          "both_correct": 667,
+          "bert_only_correct": 55,
+          "tfidf_only_correct": 22,
+          "both_wrong": 31,
+          "error_jaccard_overlap": 0.287,
+          "model_prediction_agreement": 0.9006,
+          "model_prediction_kappa": 0.7934,
+          "oracle_selection_accuracy": 0.96
+        },
+        "uncertainty": {
+          "accuracy_delta_bert_minus_tfidf": {
+            "observed_delta_m2_minus_m1": 0.0426,
+            "cluster_bootstrap_95ci": [
+              0.0203,
+              0.0664
+            ],
+            "ci_excludes_zero": true,
+            "per_document_deltas": {
+              "BJP_2009": 0.0707,
+              "BJP_2014": 0.0625,
+              "BJP_2019": 0.01,
+              "BJP_2024": 0.01,
+              "INC_2009": 0.0,
+              "INC_2014": 0.1034,
+              "INC_2019": 0.0638,
+              "INC_2024": 0.0303
+            },
+            "docs_improved_by_m2": 7
+          },
+          "macro_f1_delta_bert_minus_tfidf": {
+            "observed_delta_m2_minus_m1": 0.0436,
+            "cluster_bootstrap_95ci": [
+              0.0206,
+              0.0702
+            ],
+            "ci_excludes_zero": true,
+            "per_document_deltas": {
+              "BJP_2009": 0.0784,
+              "BJP_2014": 0.0687,
+              "BJP_2019": 0.01,
+              "BJP_2024": 0.0097,
+              "INC_2009": 0.0027,
+              "INC_2014": 0.1022,
+              "INC_2019": 0.0756,
+              "INC_2024": 0.0344
+            },
+            "docs_improved_by_m2": 8
+          }
+        },
+        "selected": "BERT"
+      },
+      "stage2_specificity": {
+        "eligible_n": 462,
+        "tfidf": {
+          "accuracy": 0.5866,
+          "macro_f1": 0.2763,
+          "weighted_f1": 0.577,
+          "ordinal_mae": 0.9654,
+          "qwk": 0.2785,
+          "off_by_1": 0.71,
+          "per_class": {
+            "L2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2
+            },
+            "L3": {
+              "precision": 0.4522,
+              "recall": 0.4643,
+              "f1": 0.4581,
+              "support": 112
+            },
+            "L4": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "L5": {
+              "precision": 0.4545,
+              "recall": 0.2564,
+              "f1": 0.3279,
+              "support": 39
+            },
+            "L6": {
+              "precision": 0.6949,
+              "recall": 0.7428,
+              "f1": 0.718,
+              "support": 276
+            },
+            "L7": {
+              "precision": 0.1667,
+              "recall": 0.1429,
+              "f1": 0.1538,
+              "support": 28
+            }
+          },
+          "folds": [
+            {
+              "held_out_document": "BJP_2009",
+              "train_n": 396,
+              "test_n": 66,
+              "accuracy": 0.6212,
+              "macro_f1": 0.3539
+            },
+            {
+              "held_out_document": "BJP_2014",
+              "train_n": 391,
+              "test_n": 71,
+              "accuracy": 0.6761,
+              "macro_f1": 0.2045
+            },
+            {
+              "held_out_document": "BJP_2019",
+              "train_n": 405,
+              "test_n": 57,
+              "accuracy": 0.5263,
+              "macro_f1": 0.2201
+            },
+            {
+              "held_out_document": "BJP_2024",
+              "train_n": 401,
+              "test_n": 61,
+              "accuracy": 0.6557,
+              "macro_f1": 0.2491
+            },
+            {
+              "held_out_document": "INC_2009",
+              "train_n": 426,
+              "test_n": 36,
+              "accuracy": 0.5,
+              "macro_f1": 0.2108
+            },
+            {
+              "held_out_document": "INC_2014",
+              "train_n": 417,
+              "test_n": 45,
+              "accuracy": 0.4,
+              "macro_f1": 0.1565
+            },
+            {
+              "held_out_document": "INC_2019",
+              "train_n": 402,
+              "test_n": 60,
+              "accuracy": 0.6333,
+              "macro_f1": 0.3098
+            },
+            {
+              "held_out_document": "INC_2024",
+              "train_n": 396,
+              "test_n": 66,
+              "accuracy": 0.5758,
+              "macro_f1": 0.2841
+            }
+          ]
+        },
+        "bert": {
+          "accuracy": 0.6169,
+          "macro_f1": 0.2847,
+          "weighted_f1": 0.6023,
+          "ordinal_mae": 0.8074,
+          "qwk": 0.4319,
+          "off_by_1": 0.7727,
+          "per_class": {
+            "L2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2
+            },
+            "L3": {
+              "precision": 0.5417,
+              "recall": 0.5804,
+              "f1": 0.5603,
+              "support": 112
+            },
+            "L4": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "L5": {
+              "precision": 0.3448,
+              "recall": 0.2564,
+              "f1": 0.2941,
+              "support": 39
+            },
+            "L6": {
+              "precision": 0.7041,
+              "recall": 0.75,
+              "f1": 0.7263,
+              "support": 276
+            },
+            "L7": {
+              "precision": 0.1579,
+              "recall": 0.1071,
+              "f1": 0.1277,
+              "support": 28
+            }
+          },
+          "folds": [
+            {
+              "held_out_document": "BJP_2009",
+              "val_document": "BJP_2014",
+              "train_n": 325,
+              "val_n": 71,
+              "test_n": 66,
+              "best_val_macro_f1": 0.3404,
+              "accuracy": 0.5303,
+              "macro_f1": 0.2943
+            },
+            {
+              "held_out_document": "BJP_2014",
+              "val_document": "BJP_2019",
+              "train_n": 334,
+              "val_n": 57,
+              "test_n": 71,
+              "best_val_macro_f1": 0.3835,
+              "accuracy": 0.831,
+              "macro_f1": 0.2786
+            },
+            {
+              "held_out_document": "BJP_2019",
+              "val_document": "BJP_2024",
+              "train_n": 344,
+              "val_n": 61,
+              "test_n": 57,
+              "best_val_macro_f1": 0.1698,
+              "accuracy": 0.5789,
+              "macro_f1": 0.1222
+            },
+            {
+              "held_out_document": "BJP_2024",
+              "val_document": "INC_2009",
+              "train_n": 365,
+              "val_n": 36,
+              "test_n": 61,
+              "best_val_macro_f1": 0.465,
+              "accuracy": 0.7213,
+              "macro_f1": 0.2494
+            },
+            {
+              "held_out_document": "INC_2009",
+              "val_document": "INC_2014",
+              "train_n": 381,
+              "val_n": 45,
+              "test_n": 36,
+              "best_val_macro_f1": 0.2442,
+              "accuracy": 0.5556,
+              "macro_f1": 0.3535
+            },
+            {
+              "held_out_document": "INC_2014",
+              "val_document": "INC_2019",
+              "train_n": 357,
+              "val_n": 60,
+              "test_n": 45,
+              "best_val_macro_f1": 0.5117,
+              "accuracy": 0.5333,
+              "macro_f1": 0.279
+            },
+            {
+              "held_out_document": "INC_2019",
+              "val_document": "INC_2024",
+              "train_n": 336,
+              "val_n": 66,
+              "test_n": 60,
+              "best_val_macro_f1": 0.4194,
+              "accuracy": 0.5833,
+              "macro_f1": 0.3257
+            },
+            {
+              "held_out_document": "INC_2024",
+              "val_document": "BJP_2009",
+              "train_n": 330,
+              "val_n": 66,
+              "test_n": 66,
+              "best_val_macro_f1": 0.1887,
+              "accuracy": 0.5303,
+              "macro_f1": 0.1155
+            }
+          ]
+        },
+        "structural_ablation_tfidf_plus_struct": {
+          "accuracy": 0.539,
+          "macro_f1": 0.3213,
+          "qwk": 0.221
+        },
+        "complementarity": {
+          "both_correct": 200,
+          "bert_only_correct": 85,
+          "tfidf_only_correct": 71,
+          "both_wrong": 106,
+          "error_jaccard_overlap": 0.4046,
+          "model_prediction_agreement": 0.5909,
+          "model_prediction_kappa": 0.2191,
+          "oracle_selection_accuracy": 0.7706
+        },
+        "ordinal_distance_distribution": {
+          "tfidf": {
+            "0": 271,
+            "1": 57,
+            "2": 20,
+            "3": 107,
+            "4": 7
+          },
+          "bert": {
+            "0": 285,
+            "1": 72,
+            "2": 15,
+            "3": 89,
+            "4": 1
+          }
+        },
+        "uncertainty": {
+          "accuracy_delta_bert_minus_tfidf": {
+            "observed_delta_m2_minus_m1": 0.0303,
+            "cluster_bootstrap_95ci": [
+              -0.0285,
+              0.0939
+            ],
+            "ci_excludes_zero": false,
+            "per_document_deltas": {
+              "BJP_2009": -0.0909,
+              "BJP_2014": 0.1549,
+              "BJP_2019": 0.0526,
+              "BJP_2024": 0.0656,
+              "INC_2009": 0.0556,
+              "INC_2014": 0.1333,
+              "INC_2019": -0.05,
+              "INC_2024": -0.0455
+            },
+            "docs_improved_by_m2": 5
+          },
+          "macro_f1_delta_bert_minus_tfidf": {
+            "observed_delta_m2_minus_m1": 0.0084,
+            "cluster_bootstrap_95ci": [
+              -0.052,
+              0.0741
+            ],
+            "ci_excludes_zero": false,
+            "per_document_deltas": {
+              "BJP_2009": -0.0595,
+              "BJP_2014": 0.0741,
+              "BJP_2019": -0.0979,
+              "BJP_2024": 0.0003,
+              "INC_2009": 0.1427,
+              "INC_2014": 0.1224,
+              "INC_2019": 0.016,
+              "INC_2024": -0.1686
+            },
+            "docs_improved_by_m2": 5
+          },
+          "qwk_delta_bert_minus_tfidf": {
+            "observed_delta_m2_minus_m1": 0.1533,
+            "cluster_bootstrap_95ci": [
+              0.0068,
+              0.2948
+            ],
+            "ci_excludes_zero": true,
+            "per_document_deltas": {
+              "BJP_2009": 0.0492,
+              "BJP_2014": 0.4832,
+              "BJP_2019": -0.0277,
+              "BJP_2024": 0.2713,
+              "INC_2009": -0.1,
+              "INC_2014": 0.1523,
+              "INC_2019": 0.0837,
+              "INC_2024": -0.2551
+            },
+            "docs_improved_by_m2": 5
+          },
+          "mae_delta_bert_minus_tfidf": {
+            "observed_delta_m2_minus_m1": -0.158,
+            "cluster_bootstrap_95ci": [
+              -0.3128,
+              -0.0085
+            ],
+            "ci_excludes_zero": true,
+            "per_document_deltas": {
+              "BJP_2009": 0.1515,
+              "BJP_2014": -0.5211,
+              "BJP_2019": -0.193,
+              "BJP_2024": -0.2787,
+              "INC_2009": 0.0,
+              "INC_2014": -0.3111,
+              "INC_2019": -0.0167,
+              "INC_2024": -0.0455
+            },
+            "docs_improved_by_m2": 1
+          }
+        },
+        "selected": "BERT"
+      },
+      "stage3_policy_area": {
+        "eligible_n": 453,
+        "tfidf_word_only": {
+          "accuracy": 0.3753,
+          "macro_f1": 0.3364
+        },
+        "tfidf_word_char": {
+          "accuracy": 0.4857,
+          "macro_f1": 0.447,
+          "weighted_f1": 0.4835,
+          "per_class": {
+            "Agriculture and rural development": {
+              "precision": 0.7292,
+              "recall": 0.6731,
+              "f1": 0.7,
+              "support": 52
+            },
+            "Defence and national security": {
+              "precision": 0.4,
+              "recall": 0.4348,
+              "f1": 0.4167,
+              "support": 23
+            },
+            "Economy and taxation": {
+              "precision": 0.5147,
+              "recall": 0.5833,
+              "f1": 0.5469,
+              "support": 60
+            },
+            "Education": {
+              "precision": 0.5135,
+              "recall": 0.5,
+              "f1": 0.5067,
+              "support": 38
+            },
+            "Employment and livelihoods": {
+              "precision": 0.4,
+              "recall": 0.3226,
+              "f1": 0.3571,
+              "support": 31
+            },
+            "Environment and energy": {
+              "precision": 0.5,
+              "recall": 0.4103,
+              "f1": 0.4507,
+              "support": 39
+            },
+            "Foreign affairs and trade": {
+              "precision": 0.4167,
+              "recall": 0.3333,
+              "f1": 0.3704,
+              "support": 15
+            },
+            "Governance and administration": {
+              "precision": 0.4737,
+              "recall": 0.5556,
+              "f1": 0.5114,
+              "support": 81
+            },
+            "Healthcare": {
+              "precision": 0.5,
+              "recall": 0.3913,
+              "f1": 0.439,
+              "support": 23
+            },
+            "Infrastructure and transport": {
+              "precision": 0.2727,
+              "recall": 0.3,
+              "f1": 0.2857,
+              "support": 20
+            },
+            "Other": {
+              "precision": 0.4545,
+              "recall": 0.2632,
+              "f1": 0.3333,
+              "support": 19
+            },
+            "Social welfare and inclusion": {
+              "precision": 0.4167,
+              "recall": 0.4808,
+              "f1": 0.4464,
+              "support": 52
+            }
+          },
+          "folds": [
+            {
+              "held_out_document": "BJP_2009",
+              "test_n": 64,
+              "accuracy": 0.4062,
+              "macro_f1": 0.307
+            },
+            {
+              "held_out_document": "BJP_2014",
+              "test_n": 66,
+              "accuracy": 0.5,
+              "macro_f1": 0.4489
+            },
+            {
+              "held_out_document": "BJP_2019",
+              "test_n": 57,
+              "accuracy": 0.4737,
+              "macro_f1": 0.4004
+            },
+            {
+              "held_out_document": "BJP_2024",
+              "test_n": 61,
+              "accuracy": 0.4098,
+              "macro_f1": 0.3029
+            },
+            {
+              "held_out_document": "INC_2009",
+              "test_n": 36,
+              "accuracy": 0.4722,
+              "macro_f1": 0.3999
+            },
+            {
+              "held_out_document": "INC_2014",
+              "test_n": 44,
+              "accuracy": 0.4773,
+              "macro_f1": 0.3501
+            },
+            {
+              "held_out_document": "INC_2019",
+              "test_n": 59,
+              "accuracy": 0.5763,
+              "macro_f1": 0.4755
+            },
+            {
+              "held_out_document": "INC_2024",
+              "test_n": 66,
+              "accuracy": 0.5606,
+              "macro_f1": 0.5018
+            }
+          ]
+        },
+        "bert": {
+          "accuracy": 0.3598,
+          "macro_f1": 0.3436,
+          "weighted_f1": 0.3576,
+          "per_class": {
+            "Agriculture and rural development": {
+              "precision": 0.5686,
+              "recall": 0.5577,
+              "f1": 0.5631,
+              "support": 52
+            },
+            "Defence and national security": {
+              "precision": 0.3226,
+              "recall": 0.4348,
+              "f1": 0.3704,
+              "support": 23
+            },
+            "Economy and taxation": {
+              "precision": 0.325,
+              "recall": 0.2167,
+              "f1": 0.26,
+              "support": 60
+            },
+            "Education": {
+              "precision": 0.3673,
+              "recall": 0.4737,
+              "f1": 0.4138,
+              "support": 38
+            },
+            "Employment and livelihoods": {
+              "precision": 0.2157,
+              "recall": 0.3548,
+              "f1": 0.2683,
+              "support": 31
+            },
+            "Environment and energy": {
+              "precision": 0.3617,
+              "recall": 0.4359,
+              "f1": 0.3953,
+              "support": 39
+            },
+            "Foreign affairs and trade": {
+              "precision": 0.2,
+              "recall": 0.1333,
+              "f1": 0.16,
+              "support": 15
+            },
+            "Governance and administration": {
+              "precision": 0.4861,
+              "recall": 0.4321,
+              "f1": 0.4575,
+              "support": 81
+            },
+            "Healthcare": {
+              "precision": 0.3043,
+              "recall": 0.3043,
+              "f1": 0.3043,
+              "support": 23
+            },
+            "Infrastructure and transport": {
+              "precision": 0.2632,
+              "recall": 0.25,
+              "f1": 0.2564,
+              "support": 20
+            },
+            "Other": {
+              "precision": 0.6,
+              "recall": 0.4737,
+              "f1": 0.5294,
+              "support": 19
+            },
+            "Social welfare and inclusion": {
+              "precision": 0.1556,
+              "recall": 0.1346,
+              "f1": 0.1443,
+              "support": 52
+            }
+          },
+          "folds": [
+            {
+              "held_out_document": "BJP_2009",
+              "val_document": "BJP_2014",
+              "train_n": 323,
+              "val_n": 66,
+              "test_n": 64,
+              "best_val_macro_f1": 0.2116,
+              "accuracy": 0.3281,
+              "macro_f1": 0.2181
+            },
+            {
+              "held_out_document": "BJP_2014",
+              "val_document": "BJP_2019",
+              "train_n": 330,
+              "val_n": 57,
+              "test_n": 66,
+              "best_val_macro_f1": 0.3751,
+              "accuracy": 0.3333,
+              "macro_f1": 0.3158
+            },
+            {
+              "held_out_document": "BJP_2019",
+              "val_document": "BJP_2024",
+              "train_n": 335,
+              "val_n": 61,
+              "test_n": 57,
+              "best_val_macro_f1": 0.3892,
+              "accuracy": 0.5263,
+              "macro_f1": 0.4544
+            },
+            {
+              "held_out_document": "BJP_2024",
+              "val_document": "INC_2009",
+              "train_n": 356,
+              "val_n": 36,
+              "test_n": 61,
+              "best_val_macro_f1": 0.2934,
+              "accuracy": 0.459,
+              "macro_f1": 0.3223
+            },
+            {
+              "held_out_document": "INC_2009",
+              "val_document": "INC_2014",
+              "train_n": 373,
+              "val_n": 44,
+              "test_n": 36,
+              "best_val_macro_f1": 0.3389,
+              "accuracy": 0.3611,
+              "macro_f1": 0.3059
+            },
+            {
+              "held_out_document": "INC_2014",
+              "val_document": "INC_2019",
+              "train_n": 350,
+              "val_n": 59,
+              "test_n": 44,
+              "best_val_macro_f1": 0.3927,
+              "accuracy": 0.4773,
+              "macro_f1": 0.3522
+            },
+            {
+              "held_out_document": "INC_2019",
+              "val_document": "INC_2024",
+              "train_n": 328,
+              "val_n": 66,
+              "test_n": 59,
+              "best_val_macro_f1": 0.2124,
+              "accuracy": 0.2034,
+              "macro_f1": 0.1741
+            },
+            {
+              "held_out_document": "INC_2024",
+              "val_document": "BJP_2009",
+              "train_n": 323,
+              "val_n": 64,
+              "test_n": 66,
+              "best_val_macro_f1": 0.1932,
+              "accuracy": 0.2424,
+              "macro_f1": 0.2083
+            }
+          ]
+        },
+        "complementarity": {
+          "both_correct": 95,
+          "bert_only_correct": 68,
+          "tfidf_only_correct": 125,
+          "both_wrong": 165,
+          "error_jaccard_overlap": 0.4609,
+          "model_prediction_agreement": 0.287,
+          "model_prediction_kappa": 0.2049,
+          "oracle_selection_accuracy": 0.6358
+        },
+        "uncertainty": {
+          "accuracy_delta_bert_minus_tfidf": {
+            "observed_delta_m2_minus_m1": -0.1258,
+            "cluster_bootstrap_95ci": [
+              -0.2346,
+              -0.0165
+            ],
+            "ci_excludes_zero": true,
+            "per_document_deltas": {
+              "BJP_2009": -0.0781,
+              "BJP_2014": -0.1667,
+              "BJP_2019": 0.0526,
+              "BJP_2024": 0.0492,
+              "INC_2009": -0.1111,
+              "INC_2014": 0.0,
+              "INC_2019": -0.3729,
+              "INC_2024": -0.3182
+            },
+            "docs_improved_by_m2": 2
+          },
+          "macro_f1_delta_bert_minus_tfidf": {
+            "observed_delta_m2_minus_m1": -0.1034,
+            "cluster_bootstrap_95ci": [
+              -0.2043,
+              -0.0007
+            ],
+            "ci_excludes_zero": true,
+            "per_document_deltas": {
+              "BJP_2009": -0.089,
+              "BJP_2014": -0.1332,
+              "BJP_2019": 0.054,
+              "BJP_2024": 0.0194,
+              "INC_2009": -0.0939,
+              "INC_2014": 0.0022,
+              "INC_2019": -0.3014,
+              "INC_2024": -0.2935
+            },
+            "docs_improved_by_m2": 3
+          }
+        },
+        "selected": "TF-IDF word + char"
+      }
+    }
+  },
+  "retrieval_evaluation": {
+    "total_pairs": 80,
+    "unique_queries": 34,
+    "relevance_distribution": {
+      "0": 44,
+      "1": 30,
+      "2": 5,
+      "3": 1
+    },
+    "correlations": {
+      "tfidf_spearman_r": 0.1944,
+      "tfidf_spearman_p": 0.083947,
+      "tfidf_pearson_r": 0.3162,
+      "bm25_spearman_r": 0.4477,
+      "bm25_spearman_p": 3.1e-05,
+      "bm25_pearson_r": 0.5446
+    },
+    "stratum_summary": {
+      "hard_negative_different_mechanism": {
+        "count": 6,
+        "rel_0": 5,
+        "rel_1": 1,
+        "rel_2": 0,
+        "rel_3": 0,
+        "relevant_ge2_count": 0,
+        "relevant_ge2_rate": 0.0,
+        "mean_relevance": 0.1667,
+        "tfidf_cosine_mean": 0.0732,
+        "bm25_mean": 7.7387
+      },
+      "hard_negative_negation": {
+        "count": 7,
+        "rel_0": 2,
+        "rel_1": 4,
+        "rel_2": 0,
+        "rel_3": 1,
+        "relevant_ge2_count": 1,
+        "relevant_ge2_rate": 0.1429,
+        "mean_relevance": 1.0,
+        "tfidf_cosine_mean": 0.1095,
+        "bm25_mean": 13.319
+      },
+      "hard_negative_numeric_or_deadline": {
+        "count": 7,
+        "rel_0": 4,
+        "rel_1": 2,
+        "rel_2": 1,
+        "rel_3": 0,
+        "relevant_ge2_count": 1,
+        "relevant_ge2_rate": 0.1429,
+        "mean_relevance": 0.5714,
+        "tfidf_cosine_mean": 0.0847,
+        "bm25_mean": 10.1347
+      },
+      "tfidf_mid": {
+        "count": 20,
+        "rel_0": 11,
+        "rel_1": 9,
+        "rel_2": 0,
+        "rel_3": 0,
+        "relevant_ge2_count": 0,
+        "relevant_ge2_rate": 0.0,
+        "mean_relevance": 0.45,
+        "tfidf_cosine_mean": 0.0449,
+        "bm25_mean": 7.6673
+      },
+      "tfidf_tail": {
+        "count": 20,
+        "rel_0": 12,
+        "rel_1": 7,
+        "rel_2": 1,
+        "rel_3": 0,
+        "relevant_ge2_count": 1,
+        "relevant_ge2_rate": 0.05,
+        "mean_relevance": 0.45,
+        "tfidf_cosine_mean": 0.035,
+        "bm25_mean": 6.4072
+      },
+      "tfidf_top": {
+        "count": 20,
+        "rel_0": 10,
+        "rel_1": 7,
+        "rel_2": 3,
+        "rel_3": 0,
+        "relevant_ge2_count": 3,
+        "relevant_ge2_rate": 0.15,
+        "mean_relevance": 0.65,
+        "tfidf_cosine_mean": 0.1228,
+        "bm25_mean": 13.4438
+      }
+    },
+    "judged_pool_diagnostics_n20_queries": {
+      "tfidf_cosine": {
+        "queries_evaluated": 20,
+        "queries_with_any_rel_ge2": 4,
+        "judged_pool_p_at_1": 0.15,
+        "judged_pool_p_at_3": 0.0667,
+        "judged_pool_mrr_ge2": 0.1667,
+        "judged_pool_ndcg_at_3": 0.6277
+      },
+      "okapi_bm25": {
+        "queries_evaluated": 20,
+        "queries_with_any_rel_ge2": 4,
+        "judged_pool_p_at_1": 0.15,
+        "judged_pool_p_at_3": 0.0667,
+        "judged_pool_mrr_ge2": 0.175,
+        "judged_pool_ndcg_at_3": 0.6922
+      }
+    },
+    "judged_pool_note": "Computed ONLY on the 20 queries with >=3 sampled/judged candidates. NOT full-corpus ranking metrics; unjudged candidates are NOT treated as irrelevant.",
+    "top_lexical_false_positives": [
+      {
+        "pair_id": "INC_2019_265__BJP_2009_232",
+        "tfidf_cosine_sim": 0.2176,
+        "human_relevance": 1,
+        "query_text": "Congress promises to ensure increased representation of women to achieve a minimum of 33 per cent in the force strength of CISF, CRPF and BSF.",
+        "candidate_text": "The BJP remains committed to 33 per cent political representation for women, and shall act on this after coming to power.",
+        "reviewer_rationale": "Same 33% target and target group (women), but CAPF strength vs political representation; different domain."
+      },
+      {
+        "pair_id": "BJP_2019_158__INC_2009_59",
+        "tfidf_cosine_sim": 0.169,
+        "human_relevance": 0,
+        "query_text": "We will set up five regional centres of excellence on urban issues.",
+        "candidate_text": "A National Unani University will be set up.",
+        "reviewer_rationale": "Urban-issues centres of excellence vs a Unani university; only 'set up' overlaps."
+      },
+      {
+        "pair_id": "BJP_2009_296__INC_2014_206",
+        "tfidf_cosine_sim": 0.1444,
+        "human_relevance": 0,
+        "query_text": "Preventive health care by way of inoculation against diseases and dissemination of information will receive focussed attention.",
+        "candidate_text": "This issue will receive separate and continued attention.",
+        "reviewer_rationale": "Candidate has no substantive content ('separate and continued attention'); cannot match preventive health."
+      },
+      {
+        "pair_id": "BJP_2009_25__INC_2014_427",
+        "tfidf_cosine_sim": 0.1184,
+        "human_relevance": 1,
+        "query_text": "Drawing lessons from experience, police forces will be trained and fully equipped to deal with situations similar to that of Mumbai and in meeting the challenge posed by Maoists and insurgents.",
+        "candidate_text": "We will ensure that our police forces are 21.",
+        "reviewer_rationale": "Police capacity theme, but candidate is truncated ('police forces are 21.') so no shared objective can be confirmed."
+      },
+      {
+        "pair_id": "INC_2024_95__BJP_2009_234",
+        "tfidf_cosine_sim": 0.114,
+        "human_relevance": 0,
+        "query_text": "Congress will provide sports scholarships of \u000610,000 per month for talented and budding sportspersons below the age of 21.",
+        "candidate_text": "Under this scheme, each girl child from disadvantaged families will receive Rs 2,000 on reaching Class 6; Rs 4,000 in Class 9; Rs 7,500 in Class 11; and, Rs 1,10,000 on completing 21 years of age.",
+        "reviewer_rationale": "Sports scholarships vs a girl-child education cash scheme; different beneficiaries and objective."
+      }
+    ]
+  },
+  "annotation_reliability": {
+    "sample_size": 120,
+    "sampling_design": "Stratified random sample (seed=20261219, 15 per manifesto across 8 manifestos from 671 non-adjudicated pool; 10 overlap with 38 targeted review).",
+    "stage1": {
+      "n": 120,
+      "agree": 113,
+      "raw_pct": 94.17,
+      "cohen_kappa": 0.8901
+    },
+    "stage2": {
+      "n": 58,
+      "agree": 39,
+      "raw_pct": 67.24,
+      "cohen_kappa": 0.4129,
+      "quadratic_weighted_kappa": 0.5092
+    },
+    "stage3": {
+      "n": 58,
+      "agree": 48,
+      "raw_pct": 82.76,
+      "cohen_kappa": 0.8047
+    }
+  },
+  "research_limitations": [
+    "Only 8 Lok Sabha manifesto documents (BJP and INC for 2009, 2014, 2019, 2024) are represented in the modelling evaluation.",
+    "633 of 800 canonical records carry single-annotator labels (110 of which are also covered by the 120-record independent reliability sample); 35 records remain explicitly UNRESOLVED.",
+    "Rare specificity classes L2 (n=2) and L4 (n=5) yield 0.0000 F1 for both TF-IDF and BERT.",
+    "Stage 3 policy-area classification is constrained by 12-class sparsity (~330-340 training pledges per 6-doc BERT fold), causing BERT to underperform word+char TF-IDF.",
+    "Retrieval evaluation covers 80 stratified candidate pairs across 34 queries (14 single-pair queries) rather than full-corpus rankings; 85% of tfidf_top pairs were judged 0 or 1 by the human reviewer.",
+    "Cosine similarity measures lexical overlap only and must never be interpreted as policy agreement, contradiction, or semantic equivalence."
+  ]
+}
